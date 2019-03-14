@@ -1,7 +1,7 @@
 
 ## Open Source API Management
 
-* What is Apiman?, page 2
-* Getting Started, page 3
-* Installing apiman on a Wildfly Server, page 5
-* Configuring API provider and Consumer, page 7
+* What is Apiman?
+* Getting Started
+* Installing apiman on a Wildfly Server
+* Configuring API provider and Consumer
